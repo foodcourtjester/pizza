@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pizza-calc-v1.34';
+const CACHE_NAME = 'pizza-calc-v1.35';
 const ASSETS_TO_CACHE = [
   './index.html',
   './manifest.json',
